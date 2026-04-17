@@ -1,9 +1,9 @@
-# AI-Browser-Agent-Pro
+# Agentic Browser Automation System
 
 A state-of-the-art intelligent web automation framework that bridges the grap between natural language requests and real-world browser execution.
 
 ## Overview
-AI-Browser-Agent-Pro leverages open-weight LLMs (like Qwen, GLM-4, and Llama) via Ollama, alongside Playwright and `browser-use`, to dynamically navigate, extract, and manipulate web elements using semantic visual reasoning.
+Agentic Browser Automation System leverages open-weight LLMs (like Qwen, GLM-4, and Llama) via Ollama, alongside Playwright and `browser-use`, to dynamically navigate, extract, and manipulate web elements using semantic visual reasoning.
 
 Instead of writing brittle CSS-selector scripts, you simply provide a natural language prompt. The AI Orchestrator acts as an autonomous digital worker—translating instructions into live DOM interactions, detecting potential hallucinations, and rendering a final `.docx` report of its actions.
 
